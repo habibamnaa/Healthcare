@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Healthcare.Api/Healthcare.Api.csproj" />
+  <Project Path="Healthcare.Domain/Healthcare.Domain.csproj" />
+  <Project Path="Healthcare.Infrastructure/Healthcare.Infrastructure.csproj" />
+  <Project Path="Healthcare.Tests/Healthcare.Tests.csproj" />
+</Solution>

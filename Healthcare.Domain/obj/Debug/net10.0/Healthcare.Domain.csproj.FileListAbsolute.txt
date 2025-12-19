@@ -1,0 +1,11 @@
+C:\Users\habib.amna\source\repos\Healthcare\Healthcare.Domain\bin\Debug\net10.0\Healthcare.Domain.deps.json
+C:\Users\habib.amna\source\repos\Healthcare\Healthcare.Domain\bin\Debug\net10.0\Healthcare.Domain.dll
+C:\Users\habib.amna\source\repos\Healthcare\Healthcare.Domain\bin\Debug\net10.0\Healthcare.Domain.pdb
+C:\Users\habib.amna\source\repos\Healthcare\Healthcare.Domain\obj\Debug\net10.0\Healthcare.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\habib.amna\source\repos\Healthcare\Healthcare.Domain\obj\Debug\net10.0\Healthcare.Domain.AssemblyInfoInputs.cache
+C:\Users\habib.amna\source\repos\Healthcare\Healthcare.Domain\obj\Debug\net10.0\Healthcare.Domain.AssemblyInfo.cs
+C:\Users\habib.amna\source\repos\Healthcare\Healthcare.Domain\obj\Debug\net10.0\Healthcare.Domain.csproj.CoreCompileInputs.cache
+C:\Users\habib.amna\source\repos\Healthcare\Healthcare.Domain\obj\Debug\net10.0\Healthcare.Domain.dll
+C:\Users\habib.amna\source\repos\Healthcare\Healthcare.Domain\obj\Debug\net10.0\refint\Healthcare.Domain.dll
+C:\Users\habib.amna\source\repos\Healthcare\Healthcare.Domain\obj\Debug\net10.0\Healthcare.Domain.pdb
+C:\Users\habib.amna\source\repos\Healthcare\Healthcare.Domain\obj\Debug\net10.0\ref\Healthcare.Domain.dll
